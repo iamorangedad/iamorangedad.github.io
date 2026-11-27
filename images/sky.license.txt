@@ -1,0 +1,26 @@
+Stars above Earth, from the International Space Station
+=======================================================
+
+Photograph
+  Title:     ISS-42 Starry Night
+  Photo ID:  ISS042-E-037847
+  Date:      13 December 2014
+  Author:    NASA / Samantha Cristoforetti
+  Source:    https://commons.wikimedia.org/wiki/File:ISS-42_Starry_Night_(2).jpg
+  Original:  https://upload.wikimedia.org/wikipedia/commons/4/4e/ISS-42_Starry_Night_%282%29.jpg
+
+License
+  Public domain. Created by the Image Science and Analysis Laboratory
+  at NASA Johnson Space Center. NASA material is not protected by
+  copyright unless noted.
+  https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Changes made for this site
+  Resized to 2200 and 1200 pixels wide and compressed as JPEG.
+  No other retouching.
+
+  sky.jpg       2200 × 1464
+  sky-1200.jpg  1200 × 799
+
+The page credits NASA / Samantha Cristoforetti, which NASA asks for
+when its photographs are used.
